@@ -1,8 +1,10 @@
 # Network-Infrastructure-Project---NewTo-Training
+## Tracer v7 Skills Assessment
 <h1>Finished Files</h1>
 
 ![Diagram of the completed network topology](Screenshots/Shaun-Topology.png)
-Packet Tracer File:
+
+![Packet Tracer File](PKT-Files/Shaun-vB-Packettracer-ITE-SKILLS-file.pkt)
 
 <h1>The Brief</h1>
 

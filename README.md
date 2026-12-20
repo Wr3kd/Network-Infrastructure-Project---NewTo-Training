@@ -1,4 +1,9 @@
 # Network-Infrastructure-Project---NewTo-Training
+<h1>Finished Files</h1>
+
+![Diagram of the completed network topology](Screenshots/Shaun-Topology.png)
+Packet Tracer File:
+
 <h1>The Brief</h1>
 
 <h2>Topology</h2>

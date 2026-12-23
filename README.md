@@ -1,10 +1,9 @@
-# Network-Infrastructure-Project---NewTo-Training
 <h1> Tracer v7 Skills Assessment </h1>
 <h2>Finished Files</h2>
 
 ![Diagram of the completed network topology](Screenshots/Shaun-Topology.png)
 
-![Packet Tracer File](PKT-Files/Shaun-vB-Packettracer-ITE-SKILLS-file.pkt)
+[Packet Tracer File](PKT-Files/Shaun-vB-Packettracer-ITE-SKILLS-file.pkt)
 
 <h2>The Brief</h2>
 
@@ -115,3 +114,68 @@ In this activity, you will configure a wireless router and an access point to ac
 3.  b. **Save Settings**
 
 NB: Remember to save your settings on the **WR**
+
+<h1>Troubleshooting Part 1</h1>
+<h2>Provided File</h2>
+
+![Troubleshooting 1 start](Screenshots/Troubleshooting1-start.png)
+
+[Packet Tracer File](PKT-Files/Troubleshooting-Part-1.pkt)
+
+<h2>Finished File</h2>
+
+![Troubleshooting 1 Finished](Screenshots/Troubleshooting1-finished.png)
+
+[Packet Tracer File](PKT-Files/Shaun-vB-Troubleshooting-Part-1.pkt)
+
+<h1>Troubleshooting Part 2</h1>
+<h2>Provided File</h2>
+
+![Troubleshooting 2 start](Screenshots/Troubleshooting2-start.png)
+
+[Packet Tracer File](PKT-Files/Troubleshooting-Part-2.pkt)
+
+<h2>Finished File</h2>
+
+![Troubleshooting 2 Finished](Screenshots/Troubleshooting2-finished.png)
+
+[Packet Tracer File](PKT-Files/Shaun-vB-Troubleshooting-Part-2.pkt)
+
+<h1>VLAN Configuration</h1>
+<h2>Provided File</h2>
+
+![VLAN Configuration Start](Screenshots/VLAN-Config-start.png)
+
+[Packet Tracer File](PKT-Files/Shaun-vB-VLAN-Configurations.pkt)
+
+<h2>Finished File</h2>
+
+![VLAN Configuration Finished](Screenshots/VLAN-Config-finished.png)
+
+[Packet Tracer File](PKT-Files/VLAN-Configurations.pkt)
+
+<h1>Wired and Wireless Task</h1>
+<h2>Provided File</h2>
+
+![Wired and Wireless Task Start](Screenshots/Wired-and-wireless-start.png)
+
+[Packet Tracer File](PKT-Files/Wired-and-Wireless-Task.pkt)
+
+<h2>Finished File</h2>
+
+![Wired and Wireless Task Finished](Screenshots/Wired-and-wireless-finished.png)
+
+[Packet Tracer File](PKT-Files/Shaun-vB-Wired-and-Wireless-Task.pkt)
+
+<h1>DHCP Relay Agent</h1>
+<h2>Provided File</h2>
+
+![DHCP Relay Agent Start](Screenshots/DHCP-Relay-Start.png)
+
+[Packet Tracer File](PKT-Files/DHCP-Relay-Agent.pkt)
+
+<h2>Finished File</h2>
+
+![DHCP Relay Agent Finished](Screenshots/DHCP-Relay-Finished.png)
+
+[Packet Tracer File](PKT-Files/Shaun-vB-DHCP-Relay-Agent.pkt)
